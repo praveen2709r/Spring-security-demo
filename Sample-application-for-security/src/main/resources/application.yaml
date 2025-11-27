@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: Sample-application-for-security
+  security:
+    user:
+      name: Praveen
+      password: Shanthi@2709
