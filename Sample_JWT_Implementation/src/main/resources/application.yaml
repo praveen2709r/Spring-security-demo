@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: Sample_JWT_Implementation
+  security:
+    user:
+      name: Praveen
+      password: Shanthi@2709
